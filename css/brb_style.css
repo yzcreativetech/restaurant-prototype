@@ -1592,7 +1592,7 @@ footer {
     background:
         linear-gradient(90deg, rgba(0, 5, 7, 0.96) 0%, rgba(0, 5, 7, 0.78) 42%, rgba(0, 5, 7, 0.38) 100% ),
         linear-gradient(180deg, rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.72)),
-        url("../assets/contact/contact-hero.webp") 70% center / cover no-repeat;
+        url("../assets/contact/contact-hero.jpeg") 70% center / cover no-repeat;
     overflow: hidden;
 }
 

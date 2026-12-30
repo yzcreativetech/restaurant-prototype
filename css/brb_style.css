@@ -177,10 +177,9 @@ img {
     width: 345px;
     max-width: 100%;
     filter:
-        brightness(1.35)
-        contrast(1.1)
-        drop-shadow(0 4px 12px rgba(0,0,0,.95))
-        drop-shadow(0 0 20px rgba(0,0,0,.7));
+        brightness(1.15)
+        contrast(1.05)
+        drop-shadow(0 3px 6px rgba(0,0,0,.65))
 }
 
 .logo-tagline {
@@ -581,7 +580,7 @@ footer {
     max-width: 1400px;
     margin: 35px auto 0;
     display: grid;
-    grid-template-columns: 42% 58%;
+    grid-template-columns: 42fr 58fr;
     align-items: center;
     gap: 50px;
     padding:80px 0;
@@ -1592,7 +1591,7 @@ footer {
     background:
         linear-gradient(90deg, rgba(0, 5, 7, 0.96) 0%, rgba(0, 5, 7, 0.78) 42%, rgba(0, 5, 7, 0.38) 100% ),
         linear-gradient(180deg, rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.72)),
-        url("../assets/contact/contact-hero.jpeg") 70% center / cover no-repeat;
+        url("../assets/contact/back-river-bistro-contact-hero.webp") 70% center / cover no-repeat;
     overflow: hidden;
 }
 
@@ -1652,7 +1651,7 @@ footer {
 .contact-inquiry {
     background: var(--olive-dark);
     display: grid;
-    grid-template-columns: 42% 58%;
+    grid-template-columns: 42fr 58fr;
     gap: 54px;
     padding: 90px 70px;
     align-items: start ;
@@ -1812,17 +1811,17 @@ footer {
 .service-hero .navbar,
 .events-hero .navbar {
     max-width: 1260px;
-    grid-template-columns: 230px minmax(0, 1fr) auto;
-    align-items: start;
-    gap: 34px;
+    grid-template-columns: 310px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 24px;
 }
 
 .hero .logo,
 .about-hero .logo,
 .service-hero .logo,
 .events-hero .logo {
-    width: 230px;
-    align-items: center;
+    width: 310px;
+    align-items: flex-start;
     padding-top: 0;
 }
 
@@ -1830,7 +1829,10 @@ footer {
 .about-hero .logo-img,
 .service-hero .logo-img,
 .events-hero .logo-img {
-    width: 220px;
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
 }
 
 .hero .logo-tagline,
@@ -1846,7 +1848,7 @@ footer {
 .events-hero .nav-links {
     width: 100%;
     min-width: 0;
-    margin-top: 18px;
+    margin-top: 0;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -1969,7 +1971,7 @@ footer {
     }
 
     .about-hero-content {
-        grid-template-columns: 46% 54%;
+        grid-template-columns: 46fr 54fr;
         gap: 34px;
     }
 
@@ -3039,7 +3041,7 @@ footer {
         background:
             linear-gradient(90deg, rgba(0, 5, 7, 0.92) 0%, rgba(0, 5, 7, 0.72) 50%, rgba(0, 5, 7, 0.42) 100%),
             linear-gradient(180deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.74)),
-            url("../assets/contact/contact-hero.webp") 64% center / cover no-repeat;
+            url("../assets/contact/back-river-bistro-contact-hero.webp") 64% center / cover no-repeat;
     }
 
     .contact-hero .navbar {
@@ -3136,7 +3138,7 @@ footer {
         background:
             linear-gradient(180deg, rgba(0, 5, 7, 0.86) 0%, rgba(0, 5, 7, 0.62) 44%, rgba(0, 5, 7, 0.94) 100%),
             linear-gradient(90deg, rgba(0, 5, 7, 0.86), rgba(0, 5, 7, 0.34)),
-            url("../assets/contact/contact-hero.webp") 58% center / cover no-repeat;
+            url("../assets/contact/back-river-bistro-contact-hero.webp") 58% center / cover no-repeat;
     }
 
     .contact-hero .logo-img {
